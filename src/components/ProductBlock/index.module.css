@@ -1,0 +1,424 @@
+/* Общие кнопки */
+.button, .button_white, .card_btn, .tocart_button {
+    font-family: var(--manrope);
+    font-weight: 700;
+    font-size: 12px;
+    text-transform: uppercase;
+    border-radius: 32px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 40px;
+    padding: 12px 40px;
+    background-color: var(--white);
+    color: var(--black);
+    letter-spacing: 1px;
+}
+
+.button:hover {
+    background-color: var(--hover);
+    transform: translateY(-2px);
+}
+
+.button_white {
+    width: 115px;
+    height: 41px;
+    background-color: var(--white);
+    color: var(--black);
+    text-align: center;
+}
+
+.button_white:hover {
+    background-color: var(--hover);
+    transform: translateY(-2px);
+}
+
+.card_btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--green);
+    color: var(--black);
+    width: 100%;
+    max-width: 316px;
+    height: 41px;
+    padding: 12px 24px;
+}
+
+.card_btn:hover {
+    background-color: var(--darkhover);
+}
+
+/* Кнопка Add to Cart */
+.tocart_button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    max-width: 316px;
+    height: 41px;
+    padding: 12px 16px;
+    background-color: var(--green);
+    color: var(--black);
+    border: none;
+    border-radius: 32px;
+    font-family: var(--manrope);
+    font-weight: 700;
+    font-size: 12px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.tocart_button:hover:not(:disabled) {
+    background-color: var(--darkhover);
+}
+
+.tocart_button:disabled {
+    background-color: #ccc;
+    color: #666;
+    cursor: not-allowed;
+}
+
+/* Состояние в корзине */
+.tocart_button.in-cart {
+    background-color: var(--darkhover);
+    color: var(--white);
+    justify-content: space-between;
+    padding: 0 12px;
+}
+
+.tocart_button.in-cart .qty-btn {
+    background: none;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+    color: var(--white);
+    font-size: 16px;
+    width: 24px;
+    height: 24px;
+}
+
+.tocart_button.in-cart .in-cart-text {
+    min-width: 24px;
+    text-align: center;
+    color: var(--white);
+}
+
+/* ProductBlock */
+.product_block {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    padding: var(--section-padding);
+    gap: 52px;
+    background-color: var(--bg);
+    flex-wrap: wrap;
+}
+
+.product_photo {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    max-width: 664px;
+}
+
+.product_photo img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--default-rounding);
+}
+
+.product_info {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 368px;
+}
+
+.main_info {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    width: 100%;
+}
+
+.product_quick_info {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 16px;
+}
+
+
+
+/* Блок In Stock / Sold Out */
+.availability_soldout {
+    font-family: var(--manrope);
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 8px 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-radius: var(--default-rounding);
+    border: 1px solid;
+    height: fit-content;
+    width: fit-content;
+    transition: all 0.3s ease;
+    background-color: transparent;
+}
+
+.availability_soldout.in-stock {
+    color: var(--green);
+    border-color: var(--green);
+}
+
+.availability_soldout.sold-out {
+    color: var(--red);
+    border-color: var(--red);
+}
+
+.circle_icon {
+    font-size: smaller;
+}
+
+/* Quantity */
+.product_quantity {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.quantity {
+    font-family: var(--manrope);
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--black);
+    min-width: 63px;
+    height: 40px;
+    border-radius: var(--default-rounding);
+    background-color: transparent;
+    border: 1px solid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 8px;
+}
+
+
+/* Collapsible контейнеры (стили контейнера только) */
+.product_notes,
+.product_ingredients {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    background-color: var(--white);
+    border-radius: 4px;
+    margin-bottom: 16px;
+}
+
+/* Заголовки и описание */
+.h1 {
+    font-family: var(--sentientl);
+    font-size: 80px;
+    color: var(--black);
+    line-height: 1;
+}
+
+.accent_text {
+    font-family: var(--manrope);
+    font-weight: 700;
+    font-size: 12px;
+    color: var(--black);
+    text-transform: uppercase;
+    text-align: center;
+    text-decoration: none;
+}
+
+.paragraph_large, .product_desc {
+    font-family: var(--manrope);
+    font-weight: 400;
+    font-size: 16px;
+    color: var(--black);
+    line-height: 1.4;
+}
+
+/* Адаптив */
+@media (max-width: 992px) {
+    .product_block {
+        gap: 32px;
+        padding: 60px 20px;
+    }
+    .product_info {
+        max-width: 100%;
+        align-items: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .product_block {
+        flex-direction: column;
+        gap: 24px;
+        padding: 40px 16px;
+    }
+    .tocart_button {
+        max-width: 100%;
+    }
+}
+
+.h2{
+    font-family: var(--sentientl);
+    font-size: 40px;
+    color: var(--black);
+    line-height: 1;
+}
+
+.h3{
+    font-family: var(--sentientl);
+    font-size: 32px;
+    color:var(--black);
+    line-height: 1;
+}
+
+.h4{
+    font-family: var(--sentientl);
+    font-size: 24px;
+    color: var(--black);
+    line-height: 1;
+    margin-top: 150px;
+}
+
+.h5{
+    font-family: var(--sentientl);
+    font-size: 20px;
+    color: var(--black);
+    line-height: 1;
+    margin-top: 150px;
+}
+
+.h6{
+    font-family: var(--sentientl);
+    font-size: 16px;
+    color: var(--black);
+    line-height: 1;
+}
+
+.section_title{
+    font-family: var(--sentient);
+    font-size: 40px;
+    font-weight: 300;
+    color: var(--black);
+    line-height: 1;
+}
+
+.section_title .italic {
+    font-style: italic;
+}
+
+.accent_text {
+    font-family: var(--manrope);
+    font-weight: 700;
+    font-size: 12px;
+    color: var(--black);
+    text-decoration: none;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.paragraph_large{
+    font-family: var(--manrope);
+    font-weight: 400;
+    font-size: 16px;
+    color: var(--black);
+    text-decoration: none;
+    flex-wrap: wrap;
+    line-height: 140%;
+}
+
+.paragraph_small{
+    font-family: var(--manrope);
+    font-weight: 400;
+    font-size: 14px;
+    color: var(--black);
+    text-decoration: none;
+}
+
+.paragraph_xsmall{
+    font-family: var(--manrope);
+    font-weight: 400;
+    font-size: 12px;
+    color: var(--black);
+    text-decoration: none;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.bold {
+    font-weight: 700;
+}
+
+.underline {
+    text-decoration: underline;
+}
+
+body {
+    width: 100%;
+    background: var(--bg);
+    font-family: var(--sentient);
+    line-height: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/*Рекомендации */
+
+.recommendations {
+    background-color: var(--bg);
+    padding: var(--section-padding);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+}
+
+/*Секция*/
+.section_block {
+    width: 100%;
+    background-image: url('../images/fragnances\ background.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 384px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 24px;
+}
+
+.tab_title {
+    font-family: var(--sentient);
+    font-weight: 100;
+    font-size: 80px;
+    color: var(--white);
+    text-align: center;
+    line-height: 1;
+    padding-top: 90px;
+}
+

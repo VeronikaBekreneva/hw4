@@ -1,0 +1,63 @@
+.product_advantages {
+    display: flex;
+    flex-direction: column;
+    padding: var(--section-padding);
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+}
+
+.advantages_list {
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+}
+
+.advantage {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.advantage_image {
+    background-color: var(--orange);
+    border-radius: 99px;
+    height: 40px;
+    width: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.advantage_image img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.accent_text {
+    font-family: var(--manrope);
+    font-weight: 700;
+    font-size: 12px;
+    color: var(--black);
+    text-decoration: none;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.paragraph_large{
+    font-family: var(--manrope);
+    font-weight: 400;
+    font-size: 14px;
+    color: var(--black);
+    text-decoration: none;
+    flex-wrap: wrap;
+    line-height: 140%;
+}

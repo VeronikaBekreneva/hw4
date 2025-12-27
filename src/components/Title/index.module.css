@@ -1,0 +1,11 @@
+.section_title{
+    font-family: var(--sentient);
+    font-size: 40px;
+    font-weight: 300;
+    color: var(--black);
+    line-height: 1;
+}
+
+.section_title .italic {
+    font-style: italic;
+}

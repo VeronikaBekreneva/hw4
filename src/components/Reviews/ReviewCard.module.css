@@ -1,0 +1,64 @@
+.reviewcard {
+    background-color: var(--white);
+    border-radius: var(--default-rounding);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 24px;
+    min-width: 280px;
+    max-width: 320px;
+    flex: 0 0 auto;
+    gap: 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.reviewcard_content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.reviewcard_stars {
+    display: flex;
+    gap: 4px;
+}
+
+.reviewcard_stars .material-icons {
+    font-size: 20px;
+    color: var(--black);
+}
+
+.reviewcard_text {
+    font-size: 14px;
+    color: var(--dark);
+}
+
+.reviewcard_footer {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: auto;
+}
+
+.reviewcard_author {
+    display: flex;
+    flex-direction: column;
+}
+
+.reviewcard_name {
+    font-family: var(--sentient);
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.reviewcard_city {
+    font-size: 12px;
+    color: var(--dark);
+}
+
+.reviewcard_avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}

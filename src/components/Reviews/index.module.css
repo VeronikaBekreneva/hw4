@@ -1,0 +1,59 @@
+.reviews {
+    width: 100%;
+    background-color: var(--bg);
+    padding: var(--section-padding);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+.reviews_list {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 32px;
+    width: 100%;
+    max-width: 1200px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+}
+
+.reviews_list::-webkit-scrollbar {
+    display: none;
+}
+
+.reviews_arrows {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.arrow {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: none;
+    background-color: var(--white);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Material Icons';
+    font-size: 24px;
+    color: var(--dark);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.arrow:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+@media (max-width: 720px) {
+    .reviews_list {
+        flex-direction: column;
+        align-items: center;
+    }
+}

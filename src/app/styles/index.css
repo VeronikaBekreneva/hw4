@@ -1,0 +1,336 @@
+/**
+* @license
+*
+* Font Family: Sentient
+* Designed by: Noopur Choksi
+* URL: https://www.fontshare.com/fonts/sentient
+* © 2025 Indian Type Foundry
+*
+* Sentient Extralight 
+* Sentient ExtralightItalic 
+* Sentient Light 
+* Sentient LightItalic 
+* Sentient Regular 
+* Sentient Italic 
+* Sentient Medium 
+* Sentient MediumItalic 
+* Sentient Bold 
+* Sentient BoldItalic 
+* Sentient Variable (Variable font)
+* Sentient VariableItalic (Variable font)
+
+*
+*/
+@font-face {
+  font-family: 'Sentient-Extralight';
+  src: url('../fonts/Sentient-Extralight.woff2') format('woff2'),
+       url('../fonts/Sentient-Extralight.woff') format('woff'),
+       url('../fonts/Sentient-Extralight.ttf') format('truetype');
+  font-weight: 200;
+  font-display: swap;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Sentient-ExtralightItalic';
+  src: url('../fonts/Sentient-ExtralightItalic.woff2') format('woff2'),
+       url('../fonts/Sentient-ExtralightItalic.woff') format('woff'),
+       url('../fonts/Sentient-ExtralightItalic.ttf') format('truetype');
+  font-weight: 200;
+  font-display: swap;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Sentient-Light';
+  src: url('../fonts/Sentient-Light.woff2') format('woff2'),
+       url('../fonts/Sentient-Light.woff') format('woff'),
+       url('../fonts/Sentient-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-display: swap;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Sentient-LightItalic';
+  src: url('../fonts/Sentient-LightItalic.woff2') format('woff2'),
+       url('../fonts/Sentient-LightItalic.woff') format('woff'),
+       url('../fonts/Sentient-LightItalic.ttf') format('truetype');
+  font-weight: 300;
+  font-display: swap;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Sentient-Regular';
+  src: url('../fonts/Sentient-Regular.woff2') format('woff2'),
+       url('../fonts/Sentient-Regular.woff') format('woff'),
+       url('../fonts/Sentient-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Sentient-Italic';
+  src: url('../fonts/Sentient-Italic.woff2') format('woff2'),
+       url('../fonts/Sentient-Italic.woff') format('woff'),
+       url('../fonts/Sentient-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Sentient-Medium';
+  src: url('../fonts/Sentient-Medium.woff2') format('woff2'),
+       url('../fonts/Sentient-Medium.woff') format('woff'),
+       url('../fonts/Sentient-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-display: swap;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Sentient-MediumItalic';
+  src: url('../fonts/Sentient-MediumItalic.woff2') format('woff2'),
+       url('../fonts/Sentient-MediumItalic.woff') format('woff'),
+       url('../fonts/Sentient-MediumItalic.ttf') format('truetype');
+  font-weight: 500;
+  font-display: swap;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Sentient-Bold';
+  src: url('../fonts/Sentient-Bold.woff2') format('woff2'),
+       url('../fonts/Sentient-Bold.woff') format('woff'),
+       url('../fonts/Sentient-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-display: swap;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Sentient-BoldItalic';
+  src: url('../fonts/Sentient-BoldItalic.woff2') format('woff2'),
+       url('../fonts/Sentient-BoldItalic.woff') format('woff'),
+       url('../fonts/Sentient-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-display: swap;
+  font-style: italic;
+}
+/**
+* This is a variable font
+* You can control variable axes as shown below:
+* font-variation-settings: wght 700.0wght 400.0;
+*
+* available axes:
+'wght' (range from 200.0 to 700.0'wght' (range from 200.0 to 700.0
+*/
+@font-face {
+  font-family: 'Sentient-Variable';
+  src: url('../fonts/Sentient-Variable.woff2') format('woff2'),
+       url('../fonts/Sentient-Variable.woff') format('woff'),
+       url('../fonts/Sentient-Variable.ttf') format('truetype');
+  font-weight: 200 700;
+  font-display: swap;
+  font-style: normal;
+}
+/**
+* This is a variable font
+* You can control variable axes as shown below:
+* font-variation-settings: wght 700.0wght 400.0;
+*
+* available axes:
+'wght' (range from 200.0 to 700.0'wght' (range from 200.0 to 700.0
+*/
+@font-face {
+  font-family: 'Sentient-VariableItalic';
+  src: url('../fonts/Sentient-VariableItalic.woff2') format('woff2'),
+       url('../fonts/Sentient-VariableItalic.woff') format('woff'),
+       url('../fonts/Sentient-VariableItalic.ttf') format('truetype');
+  font-weight: 200 700;
+  font-display: swap;
+  font-style: italic;
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+/*UI Kit */
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 300;
+    margin: 0;
+}
+
+.h1{
+    font-family: var(--sentientl);
+    font-size: 80px;
+    color: var(--black);
+    line-height: 1;
+}
+
+.h2{
+    font-family: var(--sentientl);
+    font-size: 40px;
+    color: var(--black);
+    line-height: 1;
+}
+
+.h3{
+    font-family: var(--sentientl);
+    font-size: 32px;
+    color:var(--black);
+    line-height: 1;
+}
+
+.h4{
+    font-family: var(--sentientl);
+    font-size: 24px;
+    color: var(--black);
+    line-height: 1;
+    margin-top: 150px;
+}
+
+.h5{
+    font-family: var(--sentientl);
+    font-size: 20px;
+    color: var(--black);
+    line-height: 1;
+    margin-top: 150px;
+}
+
+.h6{
+    font-family: var(--sentientl);
+    font-size: 16px;
+    color: var(--black);
+    line-height: 1;
+}
+
+.section_title{
+    font-family: var(--sentient);
+    font-size: 40px;
+    font-weight: 300;
+    color: var(--black);
+    line-height: 1;
+}
+
+.section_title .italic {
+    font-style: italic;
+}
+
+.accent_text {
+    font-family: var(--manrope);
+    font-weight: 700;
+    font-size: 12px;
+    color: var(--black);
+    text-decoration: none;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.paragraph_large{
+    font-family: var(--manrope);
+    font-weight: 400;
+    font-size: 16px;
+    color: var(--black);
+    text-decoration: none;
+    flex-wrap: wrap;
+    line-height: 140%;
+}
+
+.paragraph_small{
+    font-family: var(--manrope);
+    font-weight: 400;
+    font-size: 14px;
+    color: var(--black);
+    text-decoration: none;
+}
+
+.paragraph_xsmall{
+    font-family: var(--manrope);
+    font-weight: 400;
+    font-size: 12px;
+    color: var(--black);
+    text-decoration: none;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.bold {
+    font-weight: 700;
+}
+
+.underline {
+    text-decoration: underline;
+}
+
+body {
+    width: 100%;
+    background: var(--bg);
+    font-family: var(--sentient);
+    line-height: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/*Рекомендации */
+
+.recommendations {
+    background-color: var(--bg);
+    padding: var(--section-padding);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+}
+
+/*Секция*/
+.section_block {
+    width: 100%;
+    background-image: url('../images/fragnances\ background.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 384px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 24px;
+}
+
+.tab_title {
+    font-family: var(--sentient);
+    font-weight: 100;
+    font-size: 80px;
+    color: var(--white);
+    text-align: center;
+    line-height: 1;
+    padding-top: 90px;
+}
+
+:root {
+    --bg: #FFF0F7;
+    --green: #ABB249;
+    --orange: #E8A94C;
+    --white: #ffffff;
+    --black: #000000;
+    --red: #DD6249;
+    --hover: #e5e5e5;
+    --darkhover: #7F833F;
+    --mediumhover:#aa6384;
+    --gray: #666;
+
+    --sentient: 'Sentient', serif;
+    --sentientl: 'Sentient-Light', serif;
+    --manrope: 'Manrope', sans-serif;
+
+
+    --section-padding: 80px 40px;
+    --default-rounding: 16px 
+}
+
+.page--shop .section_block {
+    background-image: url("/fragnances background.png");
+    background-size: cover;
+    background-position: center;
+}
